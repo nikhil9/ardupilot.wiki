@@ -38,7 +38,7 @@ This document only covers relevant advanced config changes made for ops team. Fo
 Following process should be followed to use this:
     * Set `MIS_ADV_EN = 1` to use this feature. Set `MIS_ADV_EN = 0` to disable this feature.
     * Reboot
-    * if RTL is called in mission covering partial grid, last waypoint will be shifted in mission and waypoint number will be stored in `MIS_ADV_LAST_WP` param. when system is ready or next mission, check for param `MIS_ADV_LAST_WP`. This will represent the next waypoint ater takeoff.
+    * if RTL is called in mission covering partial grid, last waypoint will be shifted in mission and waypoint number will be stored in `MIS_ADV_LAST_WP` param. when system is ready or next mission, check for param `MIS_ADV_LAST_WP`. In order to send system to this waypoint after takeoff, use following steps.
       * If using mission planner, go to `Action Tab --> Set wp` and set number corresponding to `MIS_ADV_LAST_WP`
       * If using skylink, click on waypoing corresponding to `MIS_ADV_LAST_WP` and fly here. 
     * In case of any doubt, contact me.
