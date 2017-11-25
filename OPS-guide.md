@@ -1,7 +1,7 @@
-Version to be used --> [ops1.1](https://github.com/nikhil9/ardupilot/releases/tag/ops1.1)
+Version to be used --> [ops1.2](https://github.com/nikhil9/ardupilot/releases/tag/ops1.2)
 
 **Flash instructions:**
- - Download following files from [ops1.1](https://github.com/nikhil9/ardupilot/releases/tag/ops1.1) (make sure to download both files in same directory)
+ - Download following files from [ops1.2](https://github.com/nikhil9/ardupilot/releases/tag/ops1.2) (make sure to download both files in same directory)
    - arduplane
    - arduplane.px4
  - Feed `arduplane.px4` file to flash
@@ -34,7 +34,8 @@ This document only covers relevant advanced config changes made for ops team. Fo
       - Set `CAM_FEEDBACK_POL` to `0`
 
 3. **Advanced Mission settings**
- Idea behind this setup is to avoid repeat coverage of partial grid from previous mission. This mechanism will shift the last passed waypoint to the point where RTL is called. 
+
+Idea behind this setup is to avoid repeat coverage of partial grid from previous mission. This mechanism will shift the last passed waypoint to the point where RTL is called. 
 Following process should be followed to use this:
     * Set `MIS_ADV_EN = 1` to use this feature. Set `MIS_ADV_EN = 0` to disable this feature.
     * Reboot
