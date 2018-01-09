@@ -1,4 +1,5 @@
 **Instructions:**
+- Flash copter firmware 3.5.2 or later
 - Set `CAN_P1_DRIVER` `1`
 - Set `CAN_D1_PROTOCOL` to `1`
 - Reboot
